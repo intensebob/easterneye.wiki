@@ -1,0 +1,1 @@
+In the game [Cookie Clicker](https://cookie-clicker.net/), you may bake many tasty cookies. A fantastic idle clicker game with a baking theme is called Cookie Clicker. Click on the enormous cookie to start baking cookies. Buy upgrades with the cookies you've gathered. Which will result in receiving more cookies overall. You get the picture.
